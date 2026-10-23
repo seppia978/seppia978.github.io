@@ -125,6 +125,7 @@ sections:
               <span class="pinned-news-cta">View on GitHub</span>
             </a>
             <ul class="latest-news-list">
+              <li><time>Oct 2026</time><span><a href="/event/nyuad_2610/">I gave a talk on aligning AI to custom, written policies at the CCSAD Cybersecurity Seminar, NYU Abu Dhabi.</a></span></li>
               <li><time>Aug 2026</time><span><a href="/publication/2608-emnlp-copyshield/">CopyShield</a> accepted at EMNLP 2026 as an <strong>Oral</strong>.</span></li>
               <li><time>Jun 2026</time><span><a href="/publication/2511-eccv-spqr/">SPQR</a> accepted at ECCV 2026.</span></li>
               <li><time>Jun 2026</time><span><a href="/publication/2606-arxiv-finetuning_reversion/">A Gravitational Interpretation of Safety Reversion under Fine-Tuning</a> is online on arXiv.</span></li>
