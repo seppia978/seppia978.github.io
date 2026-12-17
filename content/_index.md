@@ -48,7 +48,7 @@ sections:
             </div>
             <div class="panel-highlight">
               <span>Latest</span>
-              <a href="/publication/2608-emnlp-copyshield/">CopyShield accepted at EMNLP 2026 <strong class="pub-highlight">Oral</strong></a>
+              <a href="/publication/2610-iclr-constitution_guided_wm/">Constitution-Guided Watermarking accepted at ICLR 2027</a>
             </div>
             <a class="views-badge" href="https://hits.sh/seppia978.github.io/" target="_blank" rel="noopener" aria-label="View site traffic statistics">
               <img src="https://hits.sh/seppia978.github.io.svg?view=total&amp;style=flat-square&amp;label=Views&amp;color=0d9488&amp;labelColor=14171a" alt="Site views" referrerpolicy="no-referrer" decoding="async">
@@ -115,7 +115,7 @@ sections:
       text: |-
         <div class="news-board">
           <div class="latest-news-aside">
-            <p class="latest-news-meta">Selected venues: EMNLP x1 · ECCV x2 · ICPR x2 · NAACL Findings x1 · ICIAP x2 · IEEE Intelligent Systems x1 · CVPRW x1</p>
+            <p class="latest-news-meta">Selected venues: ICLR x1 · EMNLP x1 · ECCV x2 · ICPR x2 · NAACL Findings x1 · ICIAP x2 · IEEE Intelligent Systems x1 · CVPRW x1</p>
           </div>
           <div class="latest-news-main">
             <a class="pinned-news-card" href="https://github.com/seppia978/DeadlineDeck" target="_blank" rel="noopener">
@@ -125,6 +125,7 @@ sections:
               <span class="pinned-news-cta">View on GitHub</span>
             </a>
             <ul class="latest-news-list">
+              <li><time>Dec 2026</time><span><a href="/publication/2610-iclr-constitution_guided_wm/">Constitution-Guided Watermarking</a> accepted at ICLR 2027.</span></li>
               <li><time>Oct 2026</time><span><a href="/event/nyuad_2610/">I gave a talk on aligning AI to custom, written policies at the CCSAD Cybersecurity Seminar, NYU Abu Dhabi.</a></span></li>
               <li><time>Aug 2026</time><span><a href="/publication/2608-emnlp-copyshield/">CopyShield</a> accepted at EMNLP 2026 as an <strong>Oral</strong>.</span></li>
               <li><time>Jun 2026</time><span><a href="/publication/2511-eccv-spqr/">SPQR</a> accepted at ECCV 2026.</span></li>
